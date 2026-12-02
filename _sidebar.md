@@ -1,6 +1,7 @@
 - **시연**
+  - [간략판 — 현장 투입 영상으로 한눈에 ↗](https://malburi.github.io/hnix-ax-site/brief/)
   - [시연 영상과 진행 순서](/demo/README.md)
-  - [해설 시연 영상 ①운영 · ②데이터·통제 · ③CLI · ④레이크](/demo/narrated.md)
+  - [해설 시연 영상 ①운영 · ②데이터·통제 · ③CLI · ④레이크 · ⑤⑥현장 투입](/demo/narrated.md)
   - [기능 전체 영상](/demo/features.md)
   - [SM 업무 흐름 시나리오](/demo/scenarios.md)
   - [AI 생태계 워크플로우](/demo/ecosystem.md)

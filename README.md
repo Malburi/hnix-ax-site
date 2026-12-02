@@ -4,6 +4,8 @@ HNIX AX는 SI 구축과 SM 운영 현장을 위한 AI 제품군이다. 레거시
 
 <video controls preload="metadata" poster="video/tour.jpg" src="video/tour.mp4" style="width:100%;border-radius:10px;background:#0f1d2b"></video>
 
+> **간략판** — 처음 보는 분께는 한 장짜리 [HNIX AX 간략판 ↗](https://malburi.github.io/hnix-ax-site/brief/)을 권한다. SI 구축 현장(11분 37초)과 SM 운영 현장(13분 54초)에 들고 들어가는 해설 영상을 장별로 골라 보고, 네 제품과 다른 점을 한 화면에 모았다.
+
 > 실제로 띄운 네 제품을 조작하며 녹화한 **전체 투어(19분 04초)**. 제품별 영상과 시연회 진행 순서는 [시연](/demo/README.md), 전체 흐름 그림은 [AI 생태계 워크플로우](/demo/ecosystem.md)에 있다.
 
 <div class="home-grid">
