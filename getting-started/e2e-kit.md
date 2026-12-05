@@ -8,12 +8,12 @@
 
 ## 받을 것
 
-GitHub `Malburi/hnix-ax-platform` › Releases › **E2E 꾸러미 2026-11-18 (15판 — AX Platform 0.9.3·AX-DataLake 0.6.1·PMS-X 1.3.19·AX-NAVI IDE 1.2.8)**(`e2e-kit-20261118`) (비공개 저장소 — 접근 권한으로 로그인). 모델 zip 은 바뀌지 않아 서버판 꾸러미 릴리스(`server-kit-20261105`)에 둔다 — 같은 파일이다.
+GitHub `Malburi/hnix-ax-platform` › Releases › **E2E 꾸러미 2026-12-05 (16판 — AX Platform 0.9.4·AX-DataLake 0.6.1·PMS-X 1.3.31·AX-NAVI IDE 1.2.8)**(`e2e-kit-20261205`) (비공개 저장소 — 접근 권한으로 로그인). 모델 zip 은 바뀌지 않아 서버판 꾸러미 릴리스(`server-kit-20261105`)에 둔다 — 같은 파일이다.
 
 | 파일 | 크기 | 필요 |
 |---|---|---|
-| `hnix-ax-e2e-kit-<날짜>.zip` | 약 740MB | 필수 |
-| `ollama-model-qwen3.5-4b.zip.001`·`.002` | 약 3.2GB | 회사망에서 `ollama.com`이 막혀 있으면 — 서버판 릴리스에 있다. 15판(11-18) 꾸러미의 기본 대화 모델은 `qwen2.5:3b`(비상업 라이선스)라, `e2e.config.json` 의 `ollama.chatModel` 을 `qwen3.5:4b` 로 고쳐 쓴다 |
+| `hnix-ax-e2e-kit-<날짜>.zip` | 약 750MB | 필수 |
+| `ollama-model-qwen3.5-4b.zip.001`·`.002` | 약 3.2GB | 회사망에서 `ollama.com`이 막혀 있으면 — 서버판 릴리스에 있다. 조각을 모두 `packages` 에 두면 `setup.ps1` 이 이어 붙인다. 16판부터 기본 대화 모델이 `qwen3.5:4b` 다(예전 `qwen2.5:3b` 는 비상업 라이선스). 15판 이전 꾸러미를 계속 쓰면 `e2e.config.json` 의 `ollama.chatModel` 을 `qwen3.5:4b` 로 고친다 |
 | `ollama-model-nomic-embed-text-latest.zip` | 약 240MB | 위와 같음 |
 | `SHA256SUMS.txt` | — | 받은 파일 확인(선택) |
 
@@ -21,9 +21,9 @@ GitHub `Malburi/hnix-ax-platform` › Releases › **E2E 꾸러미 2026-11-18 (1
 
 | 구성 | 내용 |
 |---|---|
-| AX Platform 0.9.3 오프라인 패키지 | 서버 번들·웹·**Node 24 런타임** 포함 |
+| AX Platform 0.9.4 오프라인 패키지 | 서버 번들·웹·**Node 24 런타임** 포함 |
 | AX-DataLake 0.6.1 설치본 | **Node·SQL 엔진·확장·글자 인식 데이터** 포함, 시연 테이블(장애·운영 인력)·ITO 온톨로지·가림·행 제한, 허브에 외부 MCP 서버로 등록. 엑셀·비정형 문서 시연 샘플 6개(`docs\datalake\`) |
-| PMS-X 1.3.19 오프라인 패키지 | **JRE 21** 포함, 시연 데이터(○○공사 인사시스템 SI·SM), 업무 템플릿·인수인계 퀴즈, 소스 수집기 0.5.2 |
+| PMS-X 1.3.31 오프라인 패키지 | **JRE 21** 포함, 시연 데이터(○○공사 인사시스템 SI·SM), 업무 템플릿·인수인계 퀴즈, 소스 수집기 0.5.14 |
 | AX-NAVI IDE 1.2.8 | 설치 프로그램(서명)을 화면 없이 사용자 폴더에 설치, 이 PC 의 플랫폼으로 연결 |
 | AX-NAVI CLI | 판정 엔진 — 실행에 필요한 의존성만 |
 | Ollama CPU 판 | 약 120MB(GPU 라이브러리 뺌). 이미 설치된 Ollama가 있으면 그것을 쓴다 |
