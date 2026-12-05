@@ -18,7 +18,7 @@ npm run web:build && npm run serve        # http://127.0.0.1:8700
 1. **모델 연결**: 사내 로컬 모델(형식 "OpenAI 호환", 주소 예: `http://127.0.0.1:11434/v1`, 사내 로컬 켬)과 필요하면 Claude(형식 "Anthropic", 조직 API 키).
 2. **모델 별칭**: 도구들이 부를 이름. 예: `hnix-local` → 로컬 대화 모델, `hnix-embed-local` → 로컬 의미 검색(임베딩) 모델, `hnix-claude` → Claude.
 
-> 로컬 모델이 없으면 Ollama로 시작할 수 있다: `ollama pull qwen2.5:3b`, `ollama pull nomic-embed-text`. 작은 모델은 도구를 여러 개 쓰는 에이전트에서 불안정하므로 시연용으로만 쓴다.
+> 로컬 모델이 없으면 Ollama로 시작할 수 있다: `ollama pull qwen3.5:4b`, `ollama pull nomic-embed-text`. 작은 모델은 도구를 여러 개 쓰는 에이전트에서 불안정하므로 시연용으로만 쓴다.
 
 ## 2. PMS-X
 

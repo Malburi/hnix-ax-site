@@ -43,9 +43,8 @@ Windows 서버판과 다른 점은 셋이다.
 |---|---|---|
 | `hnix-ax-server-linux-<날짜>.tar.gz` | 약 860MB | 리눅스 서버 꾸러미 — 세 제품 · Java · Ollama · 설치 스크립트 · 개인 PC 설치 파일(시험판이라 따로 전달) |
 | `SHA256SUMS.txt` | — | 받은 꾸러미 확인 |
-| `ollama-model-qwen2.5-3b.zip` | 약 1.8GB | 사내 대화 모델(기본) — Windows 서버판 릴리스(`Malburi/hnix-ax-platform` › `server-kit-20261105`)의 것과 같다 |
 | `ollama-model-nomic-embed-text-latest.zip` | 약 260MB | 문서 검색(임베딩) 모델 |
-| `ollama-model-qwen3.5-4b.zip.001` · `.002` | 약 3.2GB | **AX-NAVI IDE 를 사내 게이트웨이로 쓰면 필요** — IDE 에이전트용 코드 모델(`hnix-code`) |
+| `ollama-model-qwen3.5-4b.zip.001` · `.002` | 약 3.2GB | **사내 대화 모델(기본)** — 대화(`hnix-local`)와 AX-NAVI IDE 코드 모델(`hnix-code`)을 함께 맡는다. Windows 서버판 릴리스(`Malburi/hnix-ax-platform` › `server-kit-20261105`)의 것과 같다 |
 | `ollama-model-qwen3.5-2b.zip.001` · `.002` | 약 2.6GB | 선택 — 가벼운 대화 모델 |
 
 ## 3. 서버로 옮기고 풀기
@@ -79,7 +78,7 @@ ls                                                  # server.sh · server.config
 | `ports` | 기본 8700 · 8080 · 8790. 이미 쓰는 포트가 있으면 바꾼다 |
 | `allowedSubnets` | 접속을 허용할 대역. 예 `["10.20.30.0/24"]`. 비우면 사내망 어디서나(방화벽이 켜져 있을 때만 적용) |
 | `database` | 5번 |
-| `model.chatModel` · `codeModel` | 넣은 모델 파일과 맞춘다(기본 `qwen2.5:3b` · `qwen3.5:4b`) |
+| `model.chatModel` · `codeModel` | 넣은 모델 파일과 맞춘다(기본 `qwen3.5:4b` · `qwen3.5:4b` — 파일 하나로 둘 다. 예전 기본 `qwen2.5:3b` 는 비상업 라이선스라 쓰지 않는다) |
 | `pmsx.heap` | PMS-X 메모리. 기본 `2g` |
 
 ## 5. DB 고르기 — `database`

@@ -13,7 +13,7 @@ GitHub `Malburi/hnix-ax-platform` › Releases › **E2E 꾸러미 2026-11-18 (1
 | 파일 | 크기 | 필요 |
 |---|---|---|
 | `hnix-ax-e2e-kit-<날짜>.zip` | 약 740MB | 필수 |
-| `ollama-model-qwen2.5-3b.zip` | 약 1.8GB | 회사망에서 `ollama.com`이 막혀 있으면 |
+| `ollama-model-qwen3.5-4b.zip.001`·`.002` | 약 3.2GB | 회사망에서 `ollama.com`이 막혀 있으면 — 서버판 릴리스에 있다. 15판(11-18) 꾸러미의 기본 대화 모델은 `qwen2.5:3b`(비상업 라이선스)라, `e2e.config.json` 의 `ollama.chatModel` 을 `qwen3.5:4b` 로 고쳐 쓴다 |
 | `ollama-model-nomic-embed-text-latest.zip` | 약 240MB | 위와 같음 |
 | `SHA256SUMS.txt` | — | 받은 파일 확인(선택) |
 

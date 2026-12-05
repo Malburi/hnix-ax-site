@@ -15,15 +15,15 @@
 
 ## 받을 것
 
-GitHub `Malburi/hnix-ax-platform` › Releases › **서버판 꾸러미 (PostgreSQL · AX Platform 0.9.4 · AX-DataLake 0.6.1 · PMS-X 1.3.31 · AX-NAVI IDE 1.2.8)**(`server-kit-20261105`, 설치 파일은 `HNIX-AX-Server-Setup-20261202.exe`) (비공개 저장소). 설치 파일과 사내 모델 파일(`ollama-model-*`)이 이 릴리스에 모두 있다.
+GitHub `Malburi/hnix-ax-platform` › Releases › **서버판 꾸러미 (PostgreSQL · AX Platform 0.9.4 · AX-DataLake 0.6.1 · PMS-X 1.3.31 · AX-NAVI IDE 1.2.8)**(`server-kit-20261105`, 설치 파일은 `HNIX-AX-Server-Setup-20261205.exe`) (비공개 저장소). 설치 파일과 사내 모델 파일(`ollama-model-*`)이 이 릴리스에 모두 있다.
 
 설치 파일은 **서버 PC 용**과 **개인 PC 용** 두 가지다. 둘 다 회사 코드 서명이 된 설치 프로그램이다.
 
 | 파일 | 크기 | 어디에 |
 |---|---|---|
 | `HNIX-AX-Server-Setup-<날짜>.exe` | 약 790MB | **서버 PC** — 네 제품 설치·서비스·방화벽 |
-| `ollama-model-qwen2.5-3b.zip` · `ollama-model-nomic-embed-text-latest.zip` | 약 1.8GB · 260MB | 서버 — 서버 설치 파일과 **같은 폴더**에 둔다(설치 프로그램이 함께 넣는다) |
-| `ollama-model-qwen3.5-4b.zip.001`·`.002` · `ollama-model-qwen3.5-2b.zip.001`·`.002` | 약 3.2GB · 2.6GB | 선택 — 다른 대화 모델. 2GB 가 넘어 조각으로 나뉘어 있다(조각을 모두 같은 폴더에). 고르는 법은 [서버 PC 설치](https://malburi.github.io/hnix-ax-site/#/getting-started/install-server) 4번 |
+| `ollama-model-qwen3.5-4b.zip.001`·`.002` · `ollama-model-nomic-embed-text-latest.zip` | 약 3.2GB · 260MB | 서버 — 서버 설치 파일과 **같은 폴더**에 둔다(설치 프로그램이 함께 넣는다). qwen3.5:4b 하나가 대화와 IDE 코드 모델을 함께 맡는다. 2GB 가 넘어 조각으로 나뉘어 있다(조각을 모두 같은 폴더에) |
+| `ollama-model-qwen3.5-2b.zip.001`·`.002` | 약 2.6GB | 선택 — 가벼운 대화 모델. 고르는 법은 [서버 PC 설치](https://malburi.github.io/hnix-ax-site/#/getting-started/install-server) 4번 |
 | `HNIX-AX-PC-Setup-<판>.exe` | 약 200MB | **개인 PC** — AX-NAVI IDE + 회사 연결. 서버에도 들어 있어 플랫폼 `내 연결 설정`에서 받는다 |
 
 | 서버 꾸러미 안 | 내용 |
@@ -71,7 +71,7 @@ GitHub `Malburi/hnix-ax-platform` › Releases › **서버판 꾸러미 (Postgr
 
 다시 돌려도 된다 — 있는 것은 그대로, 빠진 것만 채운다. 끝나면 `관리 › 현장 연결 점검`에서 '연결 시험 포함 점검'으로 확인한다([고객사 설치와 연결 점검](/getting-started/onsite.md)과 같은 화면).
 
-**모델** — CPU의 3B 모델은 흐름 확인용이다. 품질까지 보려면 `server.config.json`의 `model.gpu`에 사내 GPU 모델 서버(OpenAI 호환, [GPU 모델 서버](/platform/eval.md))를 넣거나, 설치 전에 환경 변수 `ANTHROPIC_API_KEY`로 조직 API 키를 준다. 기밀 등급 데이터는 어느 경우든 게이트웨이가 사내 모델로만 보낸다.
+**모델** — 기본 대화 모델은 `qwen3.5:4b`(Apache-2.0)다. 12-02 판까지의 기본 `qwen2.5:3b` 는 비상업 라이선스라 바꿨다. CPU 작은 모델이라 흐름 확인 · 단일 작업용이다. 품질까지 보려면 `server.config.json`의 `model.gpu`에 사내 GPU 모델 서버(OpenAI 호환, [GPU 모델 서버](/platform/eval.md))를 넣거나, 설치 전에 환경 변수 `ANTHROPIC_API_KEY`로 조직 API 키를 준다. 기밀 등급 데이터는 어느 경우든 게이트웨이가 사내 모델로만 보낸다.
 
 **레이크 문서** — 설치가 레이크 분석가(`ana01`)의 조회 키를 만들어 플랫폼 설정 `docs.lake`에 넣고 플랫폼을 다시 시작한다. 그래서 문서 검색·채팅·현업 창구가 레이크 문서 묶음도 함께 찾고, 분석가가 볼 수 있는 묶음·열·행만 나온다. 이미 설치한 서버도 `server.ps1 install`을 다시 돌리면 연결된다. 끄려면 `server.config.json`의 `datalake.platformDocs`를 `false`로 두고 `install`을 다시 돌린다. 다른 키를 쓰려면 플랫폼 설정 폴더의 `hnix-ax.local.yaml`에 `docs.lake`를 적는다. 그쪽이 이긴다.
 
